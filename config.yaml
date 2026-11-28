@@ -3,6 +3,9 @@ languageCode: en-us
 title: Karthik Prabhu
 theme: PaperMod
 
+disableKinds:
+  - RSS
+
 menu:
   main:
     - identifier: home
@@ -36,6 +39,10 @@ menu:
 
 params:
   # theme
+  # author:
+  #   name: "Karthik Prabhu"
+  #   email: "kpp32@cam.ac.uk"
+
   showToc: true
   TocOpen: false
   ShowBreadCrumbs: true
@@ -97,8 +104,15 @@ params:
 outputs:
   home:
     - HTML
-    - RSS
     - JSON
+  page:
+    - HTML
+  section:
+    - HTML
+  taxonomy:
+    - HTML
+  term:
+    - HTML
 
 # allow HTML in MD
 markup:
